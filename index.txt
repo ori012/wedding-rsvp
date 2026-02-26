@@ -408,7 +408,7 @@
   // ──────────────────────────────────────────────────────────────
   // 🔧 שלב 3: הדבק כאן את ה-URL שקיבלת מ-Apps Script
   // ──────────────────────────────────────────────────────────────
-  const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyne0XaJaunJGp7P_9qFXylOXImCAykJq1TPhbXWrRznee0pnFMXhLMwnl8HjBp7r6b/exec';
+  const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw0eXkDYILdL9Lp3CxWuw88J7E8pDOiD2Yhcl-ZToZs06yI1bBLMwBPBWn2Rr4t6G75/exec';
 
   const form        = document.getElementById('rsvpForm');
   const noRadio     = document.getElementById('no');
@@ -507,3 +507,4 @@
 </script>
 </body>
 </html>
+
